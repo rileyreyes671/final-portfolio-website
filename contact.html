@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Riley's Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #FAF4EF;
+            color: #3E3A36;
+            padding: 30px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .hamster-bounce {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 5px;
+            animation: bounce-rotate 4s ease-in-out infinite;
+        }
+
+        @keyframes bounce-rotate {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-10px) rotate(-5deg); }
+            50% { transform: translateY(0) rotate(0deg); }
+            75% { transform: translateY(-10px) rotate(5deg); }
+        }
+
+        h1 {
+            font-family: 'Henny Penny', cursive;
+            color: #C44B3F;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        form {
+            background-color: #F5EDE3;
+            border: 2px solid #A67B5B;
+            border-radius: 15px;
+            padding: 25px;
+            width: 100%;
+            max-width: 600px;
+            min-height: 50vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            text-align: left;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #C44B3F;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        textarea { resize: vertical; min-height: 120px; }
+
+        .radio-group, .checkbox-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .radio-group label, .checkbox-group label { font-weight: normal; margin-right: 15px; }
+
+        button {
+            background-color: #C44B3F;
+            color: #FAF4EF;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Henny Penny', cursive;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            align-self: center;
+        }
+
+        button:hover { background-color: #A63931; }
+
+        .back {
+            display: block;
+            margin: 20px auto 0;
+            color: #C44B3F;
+            text-decoration: none;
+        }
+
+        .back:hover { text-decoration: underline; }
+
+        @media (max-width: 700px) {
+            form { min-height: auto; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <img src="hamster-min.png" alt="Cute hamster" class="hamster-bounce">
+
+    <h1>Contact Me!</h1>
+
+    <form action="#" method="post">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+        <div class="radio-group">
+            <label>Reason for Contact:</label>
+            <label><input type="radio" name="reason" value="project" required> Project Inquiry</label>
+            <label><input type="radio" name="reason" value="collab"> Collaboration</label>
+            <label><input type="radio" name="reason" value="other"> General Questions</label>
+        </div>
+
+        <div class="checkbox-group">
+            <label>Options:</label>
+            <label><input type="checkbox" name="option1"> Motion Graphics</label>
+            <label><input type="checkbox" name="option2"> Branding</label>
+            <label><input type="checkbox" name="option3"> Poster Design</label>
+			 <label><input type="checkbox" name="option3"> Other</label>
+        </div>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <a class="back" href="Final-Portfolio-Website.html">← Return to Homepage</a>
+
+</body>
+</html>
